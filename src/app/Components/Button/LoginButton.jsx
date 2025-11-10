@@ -7,5 +7,6 @@ export default function LoginButton() {
             <FcGoogle size={40}/>
             <p className="font-bold text-xl flex justify-center items-center text-blue-600">Sign In Using Google</p>
         </button> 
+        
     )
 }
