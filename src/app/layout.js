@@ -1,3 +1,5 @@
+import CapacitorListener from "./Components/Section/CapacitorListener";
+import StatusBarController from "./Components/Section/StatusBarController";
 import "./globals.css";
 import Providers from "./Providers";
 
@@ -76,7 +78,11 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body>
-        <Providers>{children}</Providers>
+        <Providers>
+          <CapacitorListener />
+          <StatusBarController />
+          {children}
+        </Providers>
       </body>
     </html>
   );
